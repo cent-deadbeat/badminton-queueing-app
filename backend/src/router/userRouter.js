@@ -1,12 +1,12 @@
 import express from 'express';
-import { getPlayer, getPlayerById, createPlayer, updatePlayer, deletePlayer } from '../controllers/playerController.js';
+import { getUser, getUserById, createUser, updateUser, deleteUser } from '../controllers/userController.js';
 
-const playerRouter = express.Router();
+const userRouter = express.Router();
 
-playerRouter.get('/', getPlayer);
-playerRouter.get('/:id', getPlayerById);
-playerRouter.post('/', createPlayer);
-playerRouter.put('/:id', updatePlayer);
-playerRouter.delete('/:id', deletePlayer);
+userRouter.get('/', getUser);
+userRouter.get('/:id', getUserById);
+userRouter.post('/', createUser);
+userRouter.put('/:id', updateUser);
+userRouter.delete('/:id', deleteUser);
 
-export default playerRouter;
+export default userRouter;

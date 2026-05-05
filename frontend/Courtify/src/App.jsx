@@ -23,9 +23,6 @@ const App = () => {
           <Route path='/players' element={<Players />} />
         </Routes>
       </div>
-      
-    
-      
     </div>
     </>
   )
